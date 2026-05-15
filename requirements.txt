@@ -1,0 +1,17 @@
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+
+
+## Assumptions
+
+1. Missing age values are ignored during age analysis.
+2. Dataset is assumed to be accurate.
+3. Survival values:
+   - 0 = Not Survived
+   - 1 = Survived
+4. Some missing values may affect visualization results.
+
+
